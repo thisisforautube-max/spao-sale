@@ -1,9 +1,9 @@
 {
- "captured_at": "2027-01-02 00:45 (Asia/Seoul)",
- "confirmed_at": "2027-01-02 00:45 실행 시 최종 스냅샷으로 확정",
- "source": "scrape.py 자동 수집 (2027-01-02 00:45, 재고 보유 125개 상품)",
+ "captured_at": "2027-01-02 19:24 (Asia/Seoul)",
+ "confirmed_at": "2027-01-02 19:24 실행 시 최종 스냅샷으로 확정",
+ "source": "scrape.py 자동 수집 (2027-01-02 19:24, 재고 보유 122개 상품)",
  "note": "다음 11:10·19:00 실행은 이 스냅샷을 전일 최종 기준으로 사용한다. 19:00 최종 실행(--finalize-day)에서만 갱신된다.",
- "count": 125,
+ "count": 122,
  "goods": {
   "2612025920": {
    "itemNo": "2612025920",
@@ -1383,8 +1383,7 @@
    "sizes": [
     "74",
     "78",
-    "82",
-    "86"
+    "82"
    ],
    "img": "https://spao-item.elandrs.com/r/image/oa/2026-09-22/232f295b-252e-41af-9d34-f2b7138309e3.jpg",
    "url": "https://www.spao.com/i/item?itemNo=2608016563&lowerVendNo=LV26000002"
@@ -1615,7 +1614,6 @@
    "effectiveRate": 50,
    "couponApplied": false,
    "sizes": [
-    "74",
     "78",
     "82",
     "86",
@@ -2099,26 +2097,6 @@
    "img": "https://spao-item.elandrs.com/r/image/item/2026-05-16/29d45bda-45d0-469b-ae25-7337e669fefd.jpg",
    "url": "https://www.spao.com/i/item?itemNo=2605001976&lowerVendNo=LV26000002"
   },
-  "2605002303": {
-   "itemNo": "2605002303",
-   "base": "(QR) 울 핑거리스워머",
-   "code": "SPAGGA9A90",
-   "gender": "UNISEX",
-   "cat1": "액세서리",
-   "cat2": "장갑",
-   "cat": "잡화",
-   "normalPrice": 19900,
-   "price": 9900,
-   "saleRate": 50,
-   "couponPrice": 9900,
-   "effectiveRate": 50,
-   "couponApplied": false,
-   "sizes": [
-    "FREE"
-   ],
-   "img": "https://spao-item.elandrs.com/r/image/item/2026-05-15/d359e3e0-ced7-427b-8b06-c5076d336cfe.jpg",
-   "url": "https://www.spao.com/i/item?itemNo=2605002303&lowerVendNo=LV26000003"
-  },
   "2605001020": {
    "itemNo": "2605001020",
    "base": "BAYSHORE 피그먼트 반팔티",
@@ -2506,28 +2484,6 @@
    "img": "https://spao-item.elandrs.com/r/image/item/2026-05-16/daa15811-a6a8-4fbd-82df-19281af96514.jpg",
    "url": "https://www.spao.com/i/item?itemNo=2605001272&lowerVendNo=LV26000002"
   },
-  "2605001752": {
-   "itemNo": "2605001752",
-   "base": "[COOL] 스트레이트 진",
-   "code": "SPTJG25C41",
-   "gender": "UNISEX",
-   "cat1": "팬츠",
-   "cat2": "스트레이트 핏",
-   "cat": "하의",
-   "normalPrice": 49900,
-   "price": 24900,
-   "saleRate": 50,
-   "couponPrice": 24900,
-   "effectiveRate": 50,
-   "couponApplied": false,
-   "sizes": [
-    "74",
-    "82",
-    "84"
-   ],
-   "img": "https://spao-item.elandrs.com/r/image/item/2026-05-19/7f9903ef-1736-45bb-9a85-3f0bfa020170.jpg",
-   "url": "https://www.spao.com/i/item?itemNo=2605001752&lowerVendNo=LV26000002"
-  },
   "2605000893": {
    "itemNo": "2605000893",
    "base": "[ACTIVE] 이지 재킷",
@@ -2617,26 +2573,6 @@
    "img": "https://spao-item.elandrs.com/r/image/item/2026-05-20/ae9dd8f3-0386-478e-803f-8b4ff6af6d30.jpg",
    "url": "https://www.spao.com/i/item?itemNo=2605000737&lowerVendNo=LV26000002"
   },
-  "2605001078": {
-   "itemNo": "2605001078",
-   "base": "HOAR 라운드 숄더백",
-   "code": "SPAKGA9A73",
-   "gender": "UNISEX",
-   "cat1": "액세서리",
-   "cat2": "가방",
-   "cat": "잡화",
-   "normalPrice": 29900,
-   "price": 15900,
-   "saleRate": 47,
-   "couponPrice": 15900,
-   "effectiveRate": 47,
-   "couponApplied": false,
-   "sizes": [
-    "FREE"
-   ],
-   "img": "https://spao-item.elandrs.com/r/image/item/2026-05-15/882b6d1e-823c-45d3-9a71-0e07756e4d90.jpg",
-   "url": "https://www.spao.com/i/item?itemNo=2605001078&lowerVendNo=LV26000003"
-  },
   "2605001993": {
    "itemNo": "2605001993",
    "base": "남성 이태리레더 벨트",
@@ -2655,7 +2591,7 @@
     "M"
    ],
    "img": "https://spao-item.elandrs.com/r/image/item/2026-05-15/34297253-a46c-47c0-be85-46ef2002a9e7.jpg",
-   "url": "https://www.spao.com/i/item?itemNo=2605001993&lowerVendNo=LV26000002"
+   "url": "https://www.spao.com/i/item?itemNo=2605001993&lowerVendNo=LV26000003"
   },
   "2605000528": {
    "itemNo": "2605000528",
